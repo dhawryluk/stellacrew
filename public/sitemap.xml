@@ -3,13 +3,42 @@
   <url><loc>https://stellacrewgaming.com/</loc></url>
   <url><loc>https://stellacrewgaming.com/gta6</loc></url>
   <url><loc>https://stellacrewgaming.com/gta6/checklist</loc></url>
-  <url><loc>https://stellacrewgaming.com/car-builder</loc></url>
-  <url><loc>https://stellacrewgaming.com/beff/components</loc></url>
-  <url><loc>https://stellacrewgaming.com/beff/guides</loc></url>
-  <url><loc>https://stellacrewgaming.com/beff/merging</loc></url>
-  <url><loc>https://stellacrewgaming.com/gallery</loc></url>
   <url><loc>https://stellacrewgaming.com/resources</loc></url>
-  <!-- Add one line per real guide, for example:
-  <url><loc>https://stellacrewgaming.com/beff/guides/YOUR-GUIDE-ID</loc></url>
-  -->
+  <url><loc>https://stellacrewgaming.com/car-builder</loc></url>
+  <url><loc>https://stellacrewgaming.com/gallery</loc></url>
+  <url><loc>https://stellacrewgaming.com/vault</loc></url>
+  <url><loc>https://stellacrewgaming.com/beff/components</loc></url>
+  <url><loc>https://stellacrewgaming.com/beff/merging</loc></url>
+  <url><loc>https://stellacrewgaming.com/beff/guides</loc></url>
+  <!-- BEFF guides -->
+  <url><loc>https://stellacrewgaming.com/beff/guides/m_invisible_torso</loc></url>
+  <url><loc>https://stellacrewgaming.com/beff/guides/m_paramedic_top</loc></url>
+  <url><loc>https://stellacrewgaming.com/beff/guides/m_paramedic_jacket</loc></url>
+  <url><loc>https://stellacrewgaming.com/beff/guides/m_red_leather</loc></url>
+  <url><loc>https://stellacrewgaming.com/beff/guides/m_yung_hoodie</loc></url>
+  <url><loc>https://stellacrewgaming.com/beff/guides/m_golf_shirt</loc></url>
+  <url><loc>https://stellacrewgaming.com/beff/guides/m_golf_shirt_tucked</loc></url>
+  <url><loc>https://stellacrewgaming.com/beff/guides/m_green_varsity</loc></url>
+  <url><loc>https://stellacrewgaming.com/beff/guides/m_sleeveless_leather</loc></url>
+  <url><loc>https://stellacrewgaming.com/beff/guides/m_noose_top</loc></url>
+  <url><loc>https://stellacrewgaming.com/beff/guides/f_epsilon_top</loc></url>
+  <url><loc>https://stellacrewgaming.com/beff/guides/f_paramedic_shirt</loc></url>
+  <url><loc>https://stellacrewgaming.com/beff/guides/f_paramedic_jacket</loc></url>
+  <url><loc>https://stellacrewgaming.com/beff/guides/f_red_leather</loc></url>
+  <url><loc>https://stellacrewgaming.com/beff/guides/f_alien_top</loc></url>
+  <url><loc>https://stellacrewgaming.com/beff/guides/f_green_varsity</loc></url>
+  <url><loc>https://stellacrewgaming.com/beff/guides/f_prison_guard_belt</loc></url>
+  <url><loc>https://stellacrewgaming.com/beff/guides/f_safety_vest_large</loc></url>
+  <url><loc>https://stellacrewgaming.com/beff/guides/f_white_sleeveless</loc></url>
+  <url><loc>https://stellacrewgaming.com/beff/guides/f_invisible_top</loc></url>
+  <url><loc>https://stellacrewgaming.com/beff/guides/f_brown_leather</loc></url>
+  <url><loc>https://stellacrewgaming.com/beff/guides/f_black_sleeveless</loc></url>
+  <url><loc>https://stellacrewgaming.com/beff/guides/f_black_leather</loc></url>
+  <url><loc>https://stellacrewgaming.com/beff/guides/f_cop_belt_2</loc></url>
+  <url><loc>https://stellacrewgaming.com/beff/guides/f_maintenance_belt</loc></url>
+  <url><loc>https://stellacrewgaming.com/beff/guides/f_yung_hoodie</loc></url>
+  <url><loc>https://stellacrewgaming.com/beff/guides/f_yung_sport_jacket</loc></url>
+  <url><loc>https://stellacrewgaming.com/beff/guides/f_teal_racing_pads</loc></url>
+  <url><loc>https://stellacrewgaming.com/beff/guides/f_modded_gray_fur</loc></url>
+  <url><loc>https://stellacrewgaming.com/terms</loc></url>
 </urlset>

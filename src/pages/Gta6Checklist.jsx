@@ -172,7 +172,7 @@ export default function Gta6Checklist() {
                           type="checkbox"
                           checked={!!checked[item.id]}
                           onChange={() => toggle(item.id)}
-                          className="mt-1 h-5 w-5 shrink-0 accent-[var(--color-accent)]"
+                          className="mt-1 h-5 w-5 shrink-0 accent-(--color-accent)"
                         />
                         <span className="min-w-0 flex-1">
                           <span

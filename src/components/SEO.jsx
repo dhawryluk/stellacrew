@@ -1,8 +1,6 @@
 import { Helmet } from "react-helmet-async";
 
 const SITE_NAME = "Stella Crew";
-// Use the exact address your site loads on (no "www"), and keep it identical
-// in index.html, sitemap.xml and robots.txt.
 const SITE_URL = "https://stellacrewgaming.com";
 const DEFAULT_IMAGE = `${SITE_URL}/images/share-image-v2.jpg`;
 const DEFAULT_DESCRIPTION =

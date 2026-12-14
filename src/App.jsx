@@ -35,8 +35,15 @@ function LayoutWrapper({ children }) {
   const isStreamOverlay = location.pathname === "/stream-overlay";
 
   useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [location.pathname]);
+  if (location.hash) {
+    const el = document.getElementById(location.hash.slice(1));
+    if (el) {
+      el.scrollIntoView();
+      return;
+    }
+  }
+  window.scrollTo(0, 0);
+}, [location.pathname, location.hash]);
 
   return (
     <div
@@ -53,7 +60,7 @@ const HomePage = () => (
   <>
     <SEO
       title="Architects of Excellence"
-      description="Stella Crew: GTA crew resources, car builder, BEFF reference and GTA 6 launch hub."
+      description="Stella Crew: GTA crew resources, car builder, BEFF reference and the GTA 6 hub."
       path="/"
     />
     <Header />
